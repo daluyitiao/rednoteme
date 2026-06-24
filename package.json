@@ -1,0 +1,13 @@
+{
+  "name": "rednoteme-desktop-config-fix",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fix:desktop-model": "node scripts/fix-desktop-model-config.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
